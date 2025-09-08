@@ -11,7 +11,7 @@ This is the easiest and most straightforward method:
 
 1. Open the **Acode** app on your Android device
 2. Navigate to **Settings** → **Plugins**
-3. Search for **"AI CLI Assistant"** in the plugin store
+3. Search for **"Renz"** in the plugin store
 4. Tap **Install** to download and install the plugin
 5. Tap **Enable** to activate the plugin
 6. Restart Acode to complete the installation
@@ -55,10 +55,6 @@ For developers who want to build from source:
 ### Acode Version
 - **Minimum required version**: Acode 1.8.0 or higher
 - **Recommended version**: Latest stable release of Acode
-
-### Android Version
-- **Minimum required version**: Android 7.0 (Nougat) or higher
-- **Recommended version**: Android 10 or higher for optimal performance
 
 ### Device Specifications
 - **RAM**: Minimum 2GB, recommended 4GB or more
