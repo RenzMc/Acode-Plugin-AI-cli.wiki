@@ -8,7 +8,7 @@ After installing the plugin and restarting Acode, follow these steps to set it u
 
 1. **Open the AI Assistant**
    - Tap the AI CLI Assistant icon in the Acode sidebar
-   - Or use the keyboard shortcut `Ctrl/Cmd + Shift + A`
+   - Or use the keyboard shortcut `Ctrl/Cmd + Shift + P`
 
 2. **Select an AI Provider**
    - The plugin will prompt you to choose an AI provider
@@ -38,7 +38,7 @@ Choosing the right AI provider depends on your needs:
 
 ### OpenAI
 - **Best for**: General-purpose coding assistance
-- **Models**: GPT-4, GPT-3.5 Turbo, and others
+- **Models**: GPT-4, GPT-3.5 Turbo, Qwen, and others
 - **Requirements**: API key from OpenAI platform
 
 ### Google Gemini
