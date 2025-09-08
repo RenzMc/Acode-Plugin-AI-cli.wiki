@@ -7,7 +7,7 @@ This guide lists all available keyboard shortcuts for the Acode AI CLI Assistant
 ### AI Assistant Access
 | Shortcut | Action | Description |
 |----------|--------|-------------|
-| `Ctrl/Cmd + Shift + A` | Open AI Assistant | Opens the main AI chat interface |
+| `Ctrl/Cmd + Shift + P` | Open Renz Ai | Opens the main AI chat interface |
 
 ### Code Selection Actions
 | Shortcut | Action | Description |
